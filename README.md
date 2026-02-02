@@ -1,0 +1,2 @@
+# SolucionSumaArreglosParalela_Gonzalez
+SolucionSumaArreglosParalela_
